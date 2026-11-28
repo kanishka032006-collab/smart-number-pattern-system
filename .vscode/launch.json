@@ -1,0 +1,13 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Run Smart Number & Pattern System",
+            "request": "launch",
+            "mainClass": "com.smartlearning.main.Main",
+            "projectName": "smart-number-pattern-system",
+            "console": "integratedTerminal"
+        }
+    ]
+}
